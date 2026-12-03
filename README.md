@@ -1,5 +1,23 @@
 # Dreamy Feedback
 
+<!-- DREAMY-QUICKSTART:START -->
+## Dùng nhanh
+
+Bản đồ API đọc từ source; xem signature tại file được dẫn trước khi gọi. Các thao tác dưới đây không thay thế hướng dẫn tích hợp hoặc bằng chứng runtime.
+
+- [`FeedbackService.SetDatabase`](Runtime/Composition/FeedbackService.cs)
+- [`FeedbackService.FindAsset`](Runtime/Composition/FeedbackService.cs)
+- [`FeedbackService.Play`](Runtime/Composition/FeedbackService.cs)
+- [`FeedbackService.StopAll`](Runtime/Composition/FeedbackService.cs)
+- [`VfxService.SetDatabase`](Runtime/Vfx/VfxService.cs)
+
+**Asmdef:** `Dreamy.Feedback.Contracts`, `Dreamy.Feedback.Editor`, `Dreamy.Feedback.Integration.Core`, `Dreamy.Feedback.Runtime`.
+
+**Dependency:** `com.unity.ugui` ≥ 2.0.0, `com.unity.modules.particlesystem` ≥ 1.0.0, `com.cysharp.unitask` ≥ 2.5.10, `com.unity.modules.imageconversion` ≥ 1.0.0.
+
+Cài dependency trước khi import sample. Khởi tạo tại composition root, truyền dependency xuống consumer; owner giải phóng subscription/tác vụ/handle khi kết thúc. Đọc README đầy đủ để chọn integration/sample đúng owner.
+<!-- DREAMY-QUICKSTART:END -->
+
 ## Phiên bản 0.4.1
 
 Refresh sample regression assertions and validation/screenshot evidence paths. No runtime effect, preset or serialized-asset contract changes.
